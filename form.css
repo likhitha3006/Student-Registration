@@ -8,3 +8,14 @@
     box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.1);
     scrollbar-shadow-color: rgba(153, 4, 4, 0.1);
  }
+button {
+    display: block;
+    margin: 20px auto;
+    padding: 10px 25px;
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width:100%;
+}
